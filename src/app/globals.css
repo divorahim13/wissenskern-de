@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --theme-bg: #ffffff;
+  --theme-surface: #fafafa;
+  --theme-elevation-50: #f4f4f5;
+  --theme-elevation-100: #e4e4e7;
+  --theme-text: #09090b;
+  --theme-muted: #52525b;
+  --theme-border: #e4e4e7;
+  --theme-border-strong: #d4d4d8;
+  --theme-accent: #1d4ed8;
+  --theme-accent-bg: #1d4ed8;
+  --theme-accent-hover: #1e40af;
+  --theme-accent-ink: #ffffff;
+  --theme-success: #047857;
+  --theme-success-bg: #ecfdf5;
+  --theme-warning: #92400e;
+  --theme-warning-bg: #fffbeb;
+  --theme-info-bg: #eff6ff;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --theme-bg: #09090b;
+  --theme-surface: #111113;
+  --theme-elevation-50: #18181b;
+  --theme-elevation-100: #27272a;
+  --theme-text: #fafafa;
+  --theme-muted: #a1a1aa;
+  --theme-border: #27272a;
+  --theme-border-strong: #3f3f46;
+  --theme-accent: #60a5fa;
+  --theme-accent-bg: #1d4ed8;
+  --theme-accent-hover: #1e40af;
+  --theme-accent-ink: #ffffff;
+  --theme-success: #34d399;
+  --theme-success-bg: #052e23;
+  --theme-warning: #fbbf24;
+  --theme-warning-bg: #2e1f05;
+  --theme-info-bg: #0f1e3a;
+  color-scheme: dark;
+}
+
+[data-contrast="high"][data-theme="light"] {
+  --theme-muted: #18181b;
+  --theme-border: #52525b;
+  --theme-border-strong: #09090b;
+  --theme-accent: #0f36b3;
+  --theme-accent-bg: #0f36b3;
+}
+
+[data-contrast="high"][data-theme="dark"] {
+  --theme-muted: #f4f4f5;
+  --theme-border: #71717a;
+  --theme-border-strong: #ffffff;
+  --theme-accent: #93c5fd;
+  --theme-accent-bg: #1d4ed8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.font-mono-code {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--theme-accent);
+  outline-offset: 2px;
+}
+
+[data-contrast="high"] a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.wk-hairline {
+  border-color: var(--theme-border);
+}
+
+.wk-surface {
+  background-color: var(--theme-surface);
+  border: 1px solid var(--theme-border);
+}
